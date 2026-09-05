@@ -12,7 +12,7 @@ const projects = [
         'Cooking-related command handling'
     ],
     image:'assets/projects/cooking-voice.png',
-    demo:'assets/projects/cooking-voice-demo.mp4',
+    demo:'https://github.com/Snehal-Patil-9868/Snehal-portfolio/releases/download/v1.0/cooking-voice-demo.mp4',
     github:''
 },
 
@@ -28,7 +28,7 @@ const projects = [
         'Prediction result display'
     ],
     image:'assets/projects/stress-prediction.png',
-    demo:'assets/projects/stress-prediction-demo.mp4',
+    demo:'https://github.com/Snehal-Patil-9868/Snehal-portfolio/releases/download/v1.0/stress-prediction-demo.mp4',
     github:''
 },
 
@@ -44,7 +44,7 @@ const projects = [
         'Result visualization'
     ],
     image:'assets/projects/instagram-prediction.png',
-    demo:'assets/projects/instagram-prediction-demo.mp4',
+    demo:'https://github.com/Snehal-Patil-9868/Snehal-portfolio/releases/download/v1.0/instagram-prediction-demo.mp4',
     github:''
 },
 
@@ -60,7 +60,7 @@ const projects = [
         'Result presentation'
     ],
     image:'assets/projects/medicine-prediction.png',
-    demo:'assets/projects/medicine-prediction-demo.mp4',
+    demo:'https://github.com/Snehal-Patil-9868/Snehal-portfolio/releases/download/v1.0/Medicine-Prediction-demo.mp4',
     github:''
 },
 
@@ -76,7 +76,7 @@ const projects = [
         'Prediction output'
     ],
     image:'assets/projects/battery-estimator.png',
-    demo:'assets/projects/battery-estimator-demo.mp4',
+    demo:'https://github.com/Snehal-Patil-9868/Snehal-portfolio/releases/download/v1.0/battery-estimator-demo.mp4',
     github:''
 }
 ];
